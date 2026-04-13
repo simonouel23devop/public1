@@ -1,4 +1,8 @@
-#
+##
+Motivation
+Quick Start
+Usage
+Contributing
 Title
 Description
 Motivation
